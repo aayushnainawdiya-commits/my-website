@@ -65,12 +65,7 @@
     border-radius: 2px;
   }
 
-  /* Hide native cursor only when the custom one is active */
-  body.cursor-none,
-  body.cursor-none a,
-  body.cursor-none button {
-    cursor: none;
-  }
+
 
   img {
     @apply select-none;
