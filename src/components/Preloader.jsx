@@ -45,9 +45,11 @@ export default function Preloader({ onDone }) {
               className="flex items-baseline gap-3"
             >
               <span className="font-serif text-[clamp(1.9rem,5.5vw,3.2rem)] font-light tracking-[-0.02em] text-ivory">
-                Atelier
+                KK
               </span>
-              <span className="text-[10px] uppercase tracking-caps text-bronze">Living</span>
+               <span className="whitespace-nowrap text-[10px] uppercase tracking-caps text-bronze">
+                Interior &amp; Exterior
+              </span>
             </motion.p>
           </div>
 
@@ -64,7 +66,7 @@ export default function Preloader({ onDone }) {
             transition={{ duration: 0.7, delay: 0.7 }}
             className="mt-5 text-[9.5px] uppercase tracking-caps text-white/35"
           >
-            Interior Architecture · Est. 2006
+                        Interior &amp; Exterior Design · Est. 2022
           </motion.p>
         </motion.div>
       )}

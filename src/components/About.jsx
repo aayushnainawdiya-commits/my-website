@@ -67,7 +67,7 @@ export default function About() {
 
             <div className="mt-6 max-w-[46ch] space-y-4 text-[15px] leading-relaxed text-graphite/80">
               <p data-reveal data-delay="0.14">
-                Atelier Living began in 2006 in a single room above a carpenter's workshop in Indiranagar.
+                KK Interior & Exterior began in 2006 in a single room above a carpenter's workshop in Indiranagar.
                 We still work with that workshop — and we still believe the best rooms are the ones
                 nobody has to explain.
               </p>

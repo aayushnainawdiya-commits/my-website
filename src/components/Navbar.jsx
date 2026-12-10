@@ -64,21 +64,21 @@ export default function Navbar() {
             href="#top"
             onClick={(e) => go(e, '#top')}
             className="group flex items-baseline gap-2.5"
-            aria-label="Atelier Living — home"
+            aria-label="KK Interior & Exterior — home"
           >
             <span
               className={`font-serif text-[22px] leading-none tracking-[-0.02em] transition-colors duration-500 ${
                 solid ? 'text-charcoal' : 'text-white'
               }`}
             >
-              Atelier
+              KK
             </span>
             <span
               className={`font-sans text-[10px] uppercase tracking-caps transition-colors duration-500 ${
                 solid ? 'text-bronze' : 'text-white/70'
               }`}
             >
-              Living
+              Interior &amp; Exterior
             </span>
             <span
               className={`h-1 w-1 rounded-full transition-colors duration-500 ${

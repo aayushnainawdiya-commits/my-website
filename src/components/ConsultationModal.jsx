@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { X, ArrowUpRight, Check, ArrowLeft } from 'lucide-react'
 import { cities } from '../data/site'
 
-export const OPEN_BRIEF_EVENT = 'atelier:open-brief'
+export const OPEN_BRIEF_EVENT = 'kk:open-brief'
 
 /** Open the consultation brief from anywhere:  openBrief()  */
 export const openBrief = () => window.dispatchEvent(new Event(OPEN_BRIEF_EVENT))
@@ -47,7 +47,7 @@ export default function ConsultationModal() {
 
     let seen = false
     try {
-      seen = sessionStorage.getItem('atelier-brief-seen') === '1'
+      seen = sessionStorage.getItem('kk-brief-seen') === '1'
     } catch {
       seen = false
     }
@@ -58,7 +58,7 @@ export default function ConsultationModal() {
         setEntered(false)
         setOpen(true)
         try {
-          sessionStorage.setItem('atelier-brief-seen', '1')
+          sessionStorage.setItem('kk-brief-seen', '1')
         } catch {
           /* private mode — ignore */
         }

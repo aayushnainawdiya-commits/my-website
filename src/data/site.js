@@ -23,7 +23,7 @@ export const navLinks = [
 /* ---------------- Hero ---------------- */
 export const hero = {
   image: 'photo-1618221195710-dd6b41faaea6',
-  eyebrow: 'Interior Architecture & Design',
+  eyebrow: 'Interior & Exterior Design',
   title: 'Spaces That Tell Your Story.',
   subtitle: 'We transform ordinary spaces into extraordinary living experiences.',
   stats: [

@@ -76,12 +76,12 @@ export default function Contact() {
             </p>
 
             <div className="mt-10 space-y-5" data-reveal data-delay="0.22">
-              <ContactLine icon={<Phone size={14} />} label="Studio line" value="+91 080 4718 2200" href="tel:+918047182200" />
-              <ContactLine icon={<Mail size={14} />} label="Write to us" value="studio@atelierliving.in" href="mailto:studio@atelierliving.in" />
+              <ContactLine icon={<Phone size={14} />} label="Studio line" value="+91 8770809914" href="tel:+918770809914" />
+              <ContactLine icon={<Mail size={14} />} label="Write to us" value="itzkkinterior4u@gmail.com" href="mailto:itzkkinterior4u@gmail.com" />
               <ContactLine
                 icon={<MapPin size={14} />}
                 label="Studio"
-                value="4th Floor, Hatworks, 12th Main, Indiranagar, Bengaluru 560038"
+                value="indore madhya pradesh, india"
               />
             </div>
 
@@ -362,11 +362,11 @@ export function Footer() {
           {/* brand */}
           <div className="md:col-span-4">
             <a href="#top" onClick={(e) => { e.preventDefault(); scrollToId('#top') }} className="flex items-baseline gap-2.5">
-              <span className="font-serif text-[24px] leading-none tracking-[-0.02em] text-charcoal">Atelier</span>
-              <span className="text-[10px] uppercase tracking-caps text-bronze">Living</span>
+              <span className="font-serif text-[24px] leading-none tracking-[-0.02em] text-charcoal">KK</span>
+              <span className="text-[10px] uppercase tracking-caps text-bronze">Interior &amp; Exterior</span>
             </a>
             <p className="mt-4 max-w-[30ch] text-[13.5px] leading-relaxed text-graphite/70">
-              An interior architecture studio designing calm, characterful homes across India since 2006.
+              An interior architecture studio designing calm, characterful homes across India since 2022.
             </p>
             <div className="mt-6 flex gap-2">
               {[
@@ -461,16 +461,16 @@ export function Footer() {
             <div className="mt-6">
               <h4 className="text-[10.5px] uppercase tracking-caps text-stone">Reach us</h4>
               <p className="mt-2 text-[13px] leading-relaxed text-graphite/70">
-                +91 080 4718 2200
+                +91 8770809914
                 <br />
-                studio@atelierliving.in
+                itzkkinterior4u@gmail.com
               </p>
             </div>
           </div>
         </div>
 
         <div className="flex flex-col items-start justify-between gap-3 py-6 text-[11.5px] text-stone sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Atelier Living Studio LLP. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} KK Interior & Exterior Studio LLP. All rights reserved.</p>
           <ul className="flex flex-wrap gap-5">
             {['Privacy', 'Terms', 'Cookies'].map((l) => (
               <li key={l}>
@@ -486,7 +486,7 @@ export function Footer() {
       {/* oversized wordmark */}
       <div aria-hidden="true" className="pointer-events-none select-none overflow-hidden">
         <p className="-mb-[0.22em] whitespace-nowrap text-center font-serif text-[clamp(4rem,17vw,15rem)] font-light leading-[0.8] tracking-[-0.05em] text-charcoal/[0.06]">
-          Atelier Living
+          KK Interior & Exterior
         </p>
       </div>
     </footer>

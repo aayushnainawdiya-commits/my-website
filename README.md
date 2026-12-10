@@ -1,10 +1,10 @@
-# ATELIER LIVING — Premium Interior Design Website
+# KK INTERIOR & EXTERIOR — Premium Interior Design Website
 
 React 19 + Vite + Tailwind CSS + Framer Motion + GSAP + Lucide + Lenis.
 
 ## Folder structure
 ```
-atelier-source/
+kk-source/
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -40,7 +40,7 @@ atelier-source/
 
 ## Chalao
 ```bash
-cd atelier-source
+cd kk-source
 npm install
 npm run dev      # http://127.0.0.1:5178
 npm run build    # dist/
