@@ -1,0 +1,185 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  :root {
+    --ivory: #f7f3ec;
+    --charcoal: #1b1917;
+    --bronze: #a9835c;
+    --ring: #a9835c;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  /* Safety: never let a stuck overlay lock the page */
+  html:not(.lenis-stopped) body {
+    overflow-x: hidden;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  body {
+    @apply bg-ivory font-sans text-charcoal antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #d8c3a6;
+    color: #1b1917;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif text-charcoal;
+    font-variation-settings: 'SOFT' 0, 'WONK' 1;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  /* Hide native cursor only when the custom one is active */
+  body.cursor-none,
+  body.cursor-none a,
+  body.cursor-none button {
+    cursor: none;
+  }
+
+  img {
+    @apply select-none;
+    -webkit-user-drag: none;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-shell px-6 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[11px] font-medium uppercase tracking-caps text-bronze;
+  }
+
+  .rule {
+    @apply h-px w-full bg-charcoal/10;
+  }
+
+  /* Fine grain overlay for editorial warmth */
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.32;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.28'/%3E%3C/svg%3E");
+  }
+
+  .link-underline {
+    @apply relative inline-block;
+  }
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-[13px] font-medium tracking-wide transition-all duration-500 ease-editorial;
+  }
+  .btn-dark {
+    @apply bg-charcoal text-ivory hover:bg-graphite active:scale-[0.98];
+  }
+  .btn-outline {
+    @apply border border-charcoal/20 text-charcoal hover:border-charcoal hover:bg-charcoal hover:text-ivory active:scale-[0.98];
+  }
+  .btn-bronze {
+    @apply bg-bronze text-white hover:bg-bronze-deep active:scale-[0.98];
+  }
+  .btn-ghost-light {
+    @apply border border-white/40 text-white backdrop-blur-sm hover:bg-white hover:text-charcoal active:scale-[0.98];
+  }
+
+  .field {
+    @apply w-full border-0 border-b border-charcoal/20 bg-transparent px-0 py-3 text-[15px] text-charcoal placeholder:text-stone/60 transition-colors duration-300 focus:border-bronze focus:outline-none focus:ring-0;
+  }
+
+  .chip {
+    @apply rounded-full border border-charcoal/15 px-4 py-2 text-[13px] text-graphite transition-all duration-300 ease-editorial hover:border-charcoal/40;
+  }
+  .chip-active {
+    @apply border-charcoal bg-charcoal text-ivory hover:border-charcoal;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .will-reveal {
+    will-change: transform, opacity, clip-path;
+  }
+  .clip-reveal {
+    clip-path: inset(0 0 100% 0);
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
