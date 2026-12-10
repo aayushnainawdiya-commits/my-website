@@ -81,7 +81,7 @@ export default function Contact() {
               <ContactLine
                 icon={<MapPin size={14} />}
                 label="Studio"
-                value="indore madhya pradesh, india"
+                value="indore"
               />
             </div>
 

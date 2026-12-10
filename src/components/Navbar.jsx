@@ -198,7 +198,7 @@ export default function Navbar() {
             <ArrowUpRight size={15} aria-hidden="true" />
           </button>
           <p className="mt-5 text-center text-[12px] text-stone">
-            Bengaluru · Mumbai · Delhi NCR
+            INDORE
           </p>
         </nav>
       </div>
